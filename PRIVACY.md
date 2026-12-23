@@ -61,6 +61,6 @@ If this policy changes, we'll update it here and change the effective date.
 
 ## Contact
 
-Questions about privacy:*
+Questions about privacy: john.pham@luminaecrown.com
 
 Luminae Crown Studio LLC
